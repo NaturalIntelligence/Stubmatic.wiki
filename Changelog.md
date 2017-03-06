@@ -1,3 +1,60 @@
+5.0.3 / 2017-03-04
+  * Bug fix: Revert "Remove unnecessary code"
+    This reverts commit 1b4d3ff59d6c93f948aaaf2b41b4fd6cde7f5053.
+  * Update .codeclimate.yml
+
+5.0.2 / 2017-03-02
+  * Update readme
+  * Remove unnecessary code
+  * Add support to validate the XML
+  * Add ratings to .codeclimate.yml
+
+5.0.1 / 2017-02-25
+  * Support both "files", and "requests" config.mappings for backward compatability
+  * Add query params in debug logs
+
+5.0.0 / 2017-02-23
+  * Fix date format issue
+  * Add feature to map multiple/all methods to single mappings
+  * Add feature to proxy requests
+  * Massive refactoring to make stubmatic fast, and structured
+  * Remove unnecessary code
+  * Add unit tests and FTs
+  * Good support for short notations
+  * Remove unnecessary dependencies
+  * Add 2 more strategies
+    - first-found + random
+    - first-found + round-robin
+  * Integratation with travis-ci
+  * Change logging messages
+    1) throw error on server error instead of process.exit()
+    2) when delay
+  * Bug fix: Handle mapping which doesn't have response body
+  * Remove deprecated CLI options
+  * Fix bugs:
+    response file resolver when stubs directory doesn't present
+    index.js : options[-d] was not being set
+  * Introduce mappings: response.sendasfile
+  * Integrate coveralls, codeclimate, bithound etc.
+  * fix typo
+  * Add json & yaml validator
+  * Start stubmatic programmatically
+  * Support yarn
+  * Remove deep-merge dependency
+  * Add travis notification
+  * Fix unit tests for mapping builder
+  * Simplify ConfigBuilder with few bug fixes
+  * Add support for more properties in short notations and default mappings
+    Rename mappings.requests to mappings.files
+  * Change dbset marker to return whichever key is set
+    Change mappingsloader to work on function call
+  * Remove dependency from 3rd party module line-reader
+  * comment console log
+  * Add dump function
+  * Add dbset marker
+    Pass RequestContext to markers
+  * Add Vulnerabilities badge
+
 4.2.1 / 2016-12-28
   * Add --debug option for easy debugging
   * Renamed the project to Stubmatic
