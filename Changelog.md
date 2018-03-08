@@ -1,3 +1,5 @@
+5.1.0 / 2018-03-08
+  * Use of parser so that API with binary response or with special characters can be easily mocked.
 5.0.3 / 2017-03-04
   * Bug fix: Revert "Remove unnecessary code"
     This reverts commit 1b4d3ff59d6c93f948aaaf2b41b4fd6cde7f5053.
